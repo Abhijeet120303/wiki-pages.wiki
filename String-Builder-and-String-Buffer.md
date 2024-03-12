@@ -10,7 +10,7 @@
 - The String class in Java is part of the java.lang package and provides a wide range of methods for manipulating and working with strings. 
 - Strings in Java are immutable, meaning that once a string object is created, its value cannot be changed.
 
-String str="Abhijeet";
+- String str="Abhijeet";
 str.append("Nirphal);
 
 - In above example .append() Method is time consuming because of str varaible point to the "Abhijeet" and the time of .append("") time it will create new object.
