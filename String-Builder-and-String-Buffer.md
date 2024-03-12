@@ -4,7 +4,7 @@
 3) String Buffer
 
 ***
-## 1)String
+## 1) String
 
 - In Java a string is an object that represents a sequence of characters.
 - The String class in Java is part of the java.lang package and provides a wide range of methods for manipulating and working with strings. 
@@ -15,7 +15,7 @@ str.append("Nirphal);
 
 - In above example .append() Method is time consuming because of str varaible point to the "Abhijeet" and the time of .append("") time it will create new object.
 
-## 2)String Builder
+## 2) String Builder
 - In Java, the StringBuilder class is a part of the java.lang package and is used to create and manipulate mutable sequences of characters.
 - Unlike the String class, which represents immutable strings (strings that cannot be changed once created), StringBuilder allows you to modify the contents of the string without creating a new object.
 
@@ -25,7 +25,9 @@ str.append("Nirphal);
 
 ## 3) String Buffer
 - In Java, the StringBuffer class is another mutable alternative to the String class.
+
 - Like StringBuilder, StringBuffer allows you to modify the contents of a string without creating a new object. 
+
 - The key difference between StringBuilder and StringBuffer is that StringBuffer is thread-safe, meaning it is designed to be used in multithreaded environments without the need for external synchronization.
 
 # Difference between String, String builder and string buffer
