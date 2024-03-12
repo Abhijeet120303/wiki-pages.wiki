@@ -13,7 +13,7 @@
 String str="Abhijeet";
 str.append("Nirphal);
 
-- In above example .append() Methos is time consuming because of str varaible point to the "Abhijeet" and the time of .append("") time it will create new object.
+- In above example .append() Method is time consuming because of str varaible point to the "Abhijeet" and the time of .append("") time it will create new object.
 
 ## 2)String Builder
 - In Java, the StringBuilder class is a part of the java.lang package and is used to create and manipulate mutable sequences of characters.
