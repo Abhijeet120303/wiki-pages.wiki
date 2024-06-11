@@ -23,3 +23,29 @@ A web server is a server that handles HTTP requests from clients (typically web 
 - The server sends the file back to the user's browser as an HTTP response.
 
 
+## Application Server
+
+### Definition
+An application server hosts and exposes business logic and dynamic content of an application. It is designed to support the development and execution of complex applications, typically web applications.
+
+### Key Functions
+<b>Business Logic Execution:</b> Manages and executes the business logic of the application.
+<b>Dynamic Content Generation:</b> Generates dynamic content based on user interactions and data processing.
+<b>Transaction Management:</b> Ensures the ACID properties of transactions in applications.
+<b>Resource Pooling:</b> Manages resources such as database connections and thread pools efficiently.
+
+### Common Application Servers
+
+<b>Apache Tomcat:</b> An open-source application server for running Java applications.
+<b>JBoss/WildFly:</b> A Java EE-based application server.
+<b>Microsoft .NET Framework:</b> A platform for building and running applications on Windows.
+
+### Example Usage
+
+- A user submits a form on a web page.
+- The web server forwards the request to the application server.
+- The application server processes the form data, executes business logic, and interacts with databases.
+- The application server generates a dynamic response (e.g., a confirmation page) and sends it back to the web server.
+- The web server then delivers the response to the user's browser.
+
+
