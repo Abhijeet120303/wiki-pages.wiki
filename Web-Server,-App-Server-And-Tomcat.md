@@ -55,15 +55,15 @@ An application server hosts and exposes business logic and dynamic content of an
 
 Tomcat, officially known as Apache Tomcat, is a free and open-source software that acts as a servlet container specifically for Java web applications. 
 
-<b>Servlet Container:</b> Imagine tiny programs written in Java called servlets. These servlets handle specific tasks within a web application, like processing user requests or generating dynamic content. Tomcat provides the environment for these servlets to run efficiently.<br>
-<b>Java-focused:</b> Built using Java technologies, Tomcat is ideal for deploying web applications developed in Java. If you're working with Java web development, Tomcat is a go-to choice.
-<b>Jakarta EE Compliance:</b> Jakarta EE (formerly Java EE) is a set of specifications that define standards for developing Java web applications. Tomcat implements many of these specifications, including Java Servlet, JavaServer Pages (JSP), and Java WebSocket. This ensures compatibility and a standardized approach.
-<b>Lightweight and Efficient:</b> Compared to full-fledged Java application servers, Tomcat is known for its simplicity and efficiency in resource usage. It doesn't require a lot of processing power to run, making it a popular choice for development and deployment environments where resource management is important.
+<b>- Servlet Container:</b> Imagine tiny programs written in Java called servlets. These servlets handle specific tasks within a web application, like processing user requests or generating dynamic content. Tomcat provides the environment for these servlets to run efficiently.<br>
+<b>- Java-focused:</b> Built using Java technologies, Tomcat is ideal for deploying web applications developed in Java. If you're working with Java web development, Tomcat is a go-to choice.<br>
+<b>- Jakarta EE Compliance:</b> Jakarta EE (formerly Java EE) is a set of specifications that define standards for developing Java web applications. Tomcat implements many of these specifications, including Java Servlet, JavaServer Pages (JSP), and Java WebSocket. This ensures compatibility and a standardized approach.<br>
+<b>- Lightweight and Efficient:</b> Compared to full-fledged Java application servers, Tomcat is known for its simplicity and efficiency in resource usage. It doesn't require a lot of processing power to run, making it a popular choice for development and deployment environments where resource management is important.<br>
 
 In simpler terms, think of Tomcat as a specialized platform that understands the Java language and can execute Java-based web applications. It acts as a middle layer between a web server (like Apache) and the Java application. Tomcat handles the execution of servlets and JSPs, ultimately delivering dynamic content to web browsers.
 
 Here's an analogy:
 
-<b>Web Server:</b> Imagine a hotel front desk. It provides basic access (static content like room keys) to guests.
-<b>Tomcat:</b> This is like a specialized staff member at the hotel who understands your specific needs (dynamic content). They can handle complex requests and ensure a smooth experience (running servlets and JSPs).
-<b>Web Browser:</b> This is you, the guest, receiving the final service (dynamic content displayed on the web page).
+<b>Web Server:</b> Imagine a hotel front desk. It provides basic access (static content like room keys) to guests.<br>
+<b>Tomcat:</b> This is like a specialized staff member at the hotel who understands your specific needs (dynamic content). They can handle complex requests and ensure a smooth experience (running servlets and JSPs).<br>
+<b>Web Browser:</b> This is you, the guest, receiving the final service (dynamic content displayed on the web page).<br>
